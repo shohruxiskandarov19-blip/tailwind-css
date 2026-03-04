@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>SPLICE</title>
+</head>
+
+<body class="bg-black font-sans">
+
+  <header class="py-6 relative">
+    <div class="max-w-7xl mx-auto px-5 flex items-center justify-between">
+
+      <img src="./spc.png" alt="logo" class="cursor-pointer w-28 md:w-auto" />
+
+      <ul class="hidden md:flex gap-10 text-gray-400 text-sm lg:text-base">
+        <li class="cursor-pointer hover:text-white">Sounds</li>
+        <li class="cursor-pointer hover:text-white">Skills</li>
+        <li class="cursor-pointer hover:text-white">Plugins</li>
+        <li class="cursor-pointer hover:text-white">Studio</li>
+        <li class="cursor-pointer hover:text-white">Community</li>
+        <li class="cursor-pointer hover:text-white">Blog</li>
+        <li class="cursor-pointer hover:text-white">Pricing</li>
+      </ul>
+
+      <div class="flex items-center gap-4">
+        <button class="hidden md:block bg-gray-200 text-black px-6 py-2 rounded-full hover:bg-orange-400 transition">
+          Sign up
+        </button>
+
+        <button onclick="toggleMenu()" class="md:hidden text-white text-3xl">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden absolute top-full left-0 w-full bg-black text-center py-6 space-y-4 md:hidden">
+      <p class="text-gray-400 hover:text-white cursor-pointer">Sounds</p>
+      <p class="text-gray-400 hover:text-white cursor-pointer">Skills</p>
+      <p class="text-gray-400 hover:text-white cursor-pointer">Plugins</p>
+      <p class="text-gray-400 hover:text-white cursor-pointer">Studio</p>
+      <p class="text-gray-400 hover:text-white cursor-pointer">Community</p>
+      <p class="text-gray-400 hover:text-white cursor-pointer">Blog</p>
+      <p class="text-gray-400 hover:text-white cursor-pointer">Pricing</p>
+      <button class="bg-gray-200 text-black px-6 py-2 rounded-full hover:bg-orange-400 transition">
+        Sign up
+      </button>
+    </div>
+  </header>
+
+  <section
+    class="min-h-screen flex items-center bg-cover bg-center px-5"
+    style="background-image:url('./comp.png')"
+  >
+    <div class="max-w-7xl mx-auto">
+      <div class="text-white max-w-xl text-center md:text-left">
+
+        <h1 class="text-3xl sm:text-4xl md:text-6xl lg:text-7xl leading-tight">
+          Step into the <br />
+          producer's <br />
+          playground
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg md:text-xl">
+          Explore the world's best sample library and an unmatched
+          marketplace of plugins and DAWs.
+        </p>
+
+        <button class="mt-6 bg-blue-600 px-6 py-3 rounded-lg hover:bg-blue-700 transition w-full sm:w-auto">
+          Try free
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-5 text-white">
+
+      <h2 class="text-center text-3xl mb-16">About Catalog</h2>
+
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-10 text-center lg:text-left">
+
+        <div>
+          <h3 class="text-2xl mb-4">
+            A catalog so deep, it's dangerous.
+          </h3>
+
+          <p class="text-gray-300">
+            Expertly created and curated samples in any style imaginable.
+            Start swimming in sound.
+          </p>
+
+          <button class="mt-6 bg-blue-600 px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+            Explore Sounds
+          </button>
+        </div>
+
+        <img src="./cards.png" alt="" class="max-w-full" />
+      </div>
+
+      <div class="flex flex-col lg:flex-row-reverse items-center justify-between gap-10 mt-20 text-center lg:text-left">
+
+        <div>
+          <h3 class="text-2xl mb-4">
+            A workflow that actually flows.
+          </h3>
+
+          <p class="text-gray-300">
+            Preview samples in your track's key and tempo, drag and drop
+            sounds into your DAW, and organize your favorite samples.
+          </p>
+
+          <button class="mt-6 bg-blue-600 px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+            Workflow
+          </button>
+        </div>
+
+        <img src="./soul.png" alt="" class="max-w-full" />
+      </div>
+
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <div class="bg-gray-200 p-8 rounded-xl text-center">
+        <img src="./hoji aka.png"
+             class="w-44 h-44 rounded-full object-cover mx-auto mb-6" />
+        <p class="text-gray-800 mb-5">
+          I can always find what I'm looking for on Splice, whether it's
+          the exact sound I want or just a bit of inspiration.
+        </p>
+        <span class="text-gray-500 text-sm">Andrew Huang</span>
+      </div>
+
+      <div class="bg-gray-200 p-8 rounded-xl text-center">
+        <img src="./seryozni brat.png"
+             class="w-44 h-44 rounded-full object-cover mx-auto mb-6" />
+        <p class="text-gray-800 mb-5">
+          Finally a way to buy plugins that works. By paying a little
+          at a time, producers can get legit access to the top VSTs.
+        </p>
+        <span class="text-gray-500 text-sm">KSHMR</span>
+      </div>
+
+      <div class="bg-gray-200 p-8 rounded-xl text-center">
+        <img src="./qoracoy.png"
+             class="w-44 h-44 rounded-full object-cover mx-auto mb-6" />
+        <p class="text-gray-800 mb-5">
+          It's been fun to dive into Splice's creator community and
+          explore tools that support my own creative process.
+        </p>
+        <span class="text-gray-500 text-sm">Kesha Lee</span>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-[#2f3e46] border-t border-[#3f5560] py-6">
+    <div class="max-w-7xl mx-auto px-5 flex flex-col md:flex-row items-center justify-between gap-4 text-gray-400 text-sm">
+
+      <p>© 2022 Splice.com All Rights Reserved</p>
+
+      <ul class="flex gap-6 flex-wrap justify-center">
+        <li><a href="#" class="hover:text-white border-b border-dotted border-gray-500">Terms of Use</a></li>
+        <li><a href="#" class="hover:text-white border-b border-dotted border-gray-500">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-white border-b border-dotted border-gray-500">Jobs</a></li>
+        <li><a href="#" class="hover:text-white border-b border-dotted border-gray-500">Contact</a></li>
+        <li><a href="#" class="hover:text-white border-b border-dotted border-gray-500">Help</a></li>
+      </ul>
+
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("mobileMenu").classList.toggle("hidden");
+    }
+  </script>
+
+</body>
+</html>
